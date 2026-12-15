@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.env
+.venv/
+venv/
+credentials
+*.pem
+sample_photos/*
+!sample_photos/.gitkeep
+.DS_Store
