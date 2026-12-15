@@ -52,5 +52,4 @@ python src/mini_drive.py
 - URL 10 menit dibuat dengan `ExpiresIn=600`.
 
 ## Pengungkapan penggunaan AI
-Gunakan pernyataan ini hanya jika sesuai dengan proses pengerjaan sebenarnya:
 > AI digunakan sebagai alat bantu untuk menyusun kerangka dokumentasi dan memeriksa contoh kode. Seluruh kode dan hasil eksekusi diperiksa kembali oleh penyusun. Demo pada Google Colab menggunakan Moto sebagai simulasi S3.
