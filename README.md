@@ -13,9 +13,6 @@ Proyek mini object storage menggunakan Python dan `boto3`. Demo Colab memakai `m
 .
 ├── src/
 │   └── mini_drive.py
-├── docs/
-│   ├── NASKAH_VIDEO_DEMO.md
-│   └── PANDUAN_GITHUB.md
 ├── colab_moto_demo.ipynb
 ├── requirements.txt
 ├── .gitignore
